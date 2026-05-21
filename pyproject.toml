@@ -10,7 +10,14 @@ requires-python = ">=3.10"
 dependencies = ["numpy"]
 
 [tool.setuptools]
-packages = ["fuzzylib"]
+packages = [
+    "fuzzylib",
+    "fuzzylib.genetic",
+    "fuzzylib.membership",
+    "fuzzylib.operators",
+    "fuzzylib.systems",
+    "fuzzylib.viz",
+]
 
 [tool.setuptools.package-dir]
 fuzzylib = "."
