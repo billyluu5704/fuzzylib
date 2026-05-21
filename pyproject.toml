@@ -9,6 +9,8 @@ description = "Fuzzy logic library — Mamdani, TSK, IT2, Genetic Fuzzy Systems"
 requires-python = ">=3.10"
 dependencies = ["numpy"]
 
-[tool.setuptools.packages.find]
-where = ["."]
-include = ["fuzzylib*"]
+[tool.setuptools]
+packages = ["fuzzylib"]
+
+[tool.setuptools.package-dir]
+fuzzylib = "."
